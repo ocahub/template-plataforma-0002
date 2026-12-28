@@ -1,0 +1,1981 @@
+{
+  "id": "template-plataforma-0002",
+  "name": "Plataforma 0002 · Colheita",
+  "version": "1.0.0",
+  "description": "Site de um sistema com consultoria: abertura com foto, o app por dentro em telas ilustrativas, comparação, etapas, pedido de demonstração, contato e artigos.",
+  "cover": "preview.png",
+  "screenshot": "preview-full.jpg",
+  "modules": [
+    "cloud"
+  ],
+  "groups": [
+    "Topo",
+    "Conteúdo",
+    "Artigos",
+    "Contato"
+  ],
+  "email": {
+    "layout": "FAIXA",
+    "header": "#ffffff",
+    "page": "sand",
+    "accent": "primaryDark",
+    "ink": "ink"
+  },
+  "theme": {
+    "palettes": [
+      {
+        "id": "oliva",
+        "label": "Oliva e areia",
+        "primary": "#696b53",
+        "primaryDark": "#484939",
+        "accent": "#c1b9ae",
+        "dark": "#24221d",
+        "sand": "#edeae5",
+        "soft": "#e6e5dc",
+        "ink": "#24221d",
+        "muted": "#4a4b40",
+        "line": "#e3dfd7",
+        "edge": "#8a8c78"
+      },
+      {
+        "id": "barro",
+        "label": "Barro e linho",
+        "primary": "#99492f",
+        "primaryDark": "#74341f",
+        "accent": "#d9bfae",
+        "dark": "#2a1a14",
+        "sand": "#f3ebe4",
+        "soft": "#efdfd3",
+        "ink": "#2a1a14",
+        "muted": "#5b463d",
+        "line": "#e8dbd0",
+        "edge": "#a1826f"
+      },
+      {
+        "id": "mar",
+        "label": "Azul e névoa",
+        "primary": "#3b6478",
+        "primaryDark": "#264757",
+        "accent": "#b3c3cb",
+        "dark": "#16232a",
+        "sand": "#e9eef0",
+        "soft": "#dce6ea",
+        "ink": "#16232a",
+        "muted": "#435560",
+        "line": "#d9e1e5",
+        "edge": "#768d98"
+      }
+    ],
+    "fonts": [
+      {
+        "id": "hanken",
+        "label": "Hanken Grotesk",
+        "display": "'Hanken Grotesk', system-ui, sans-serif",
+        "body": "'Hanken Grotesk', system-ui, sans-serif"
+      },
+      {
+        "id": "figtree",
+        "label": "Figtree",
+        "display": "'Figtree', system-ui, sans-serif",
+        "body": "'Figtree', system-ui, sans-serif"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "header",
+      "label": "Cabeçalho",
+      "group": "Global",
+      "global": true,
+      "description": "Símbolo com o nome, menu e botão. O link dos artigos só aparece quando há post no ar.",
+      "skeleton": [
+        "logo nav buttons"
+      ],
+      "fields": [
+        {
+          "key": "symbol",
+          "label": "Símbolo",
+          "type": "image",
+          "optional": true,
+          "help": "Quadrado, ao lado do nome. Vazio: o logotipo da loja."
+        },
+        {
+          "key": "symbolLight",
+          "label": "Símbolo para o rodapé escuro",
+          "type": "image",
+          "optional": true
+        },
+        {
+          "key": "logo",
+          "label": "Nome",
+          "type": "text",
+          "optional": true,
+          "help": "Entre *asteriscos* sai mais leve. Vazio: o nome da loja."
+        },
+        {
+          "key": "icon",
+          "label": "Ícone da aba do navegador",
+          "type": "image",
+          "optional": true
+        },
+        {
+          "key": "shareImage",
+          "label": "Imagem de compartilhamento",
+          "type": "image",
+          "optional": true,
+          "help": "1200 x 630. A imagem fixa em Loja › SEO tem prioridade."
+        },
+        {
+          "key": "menu",
+          "label": "Menu",
+          "type": "items",
+          "min": 0,
+          "max": 7,
+          "itemTitle": "label",
+          "fields": [
+            {
+              "key": "label",
+              "label": "Texto",
+              "type": "text"
+            },
+            {
+              "key": "link",
+              "label": "Link",
+              "type": "text",
+              "help": "Ex.: /demonstracao, /consultoria#etapas ou um endereço completo (https://...). Vazio: abre o WhatsApp da empresa."
+            }
+          ],
+          "newItem": {
+            "label": "Nova página",
+            "link": "/"
+          }
+        },
+        {
+          "key": "button",
+          "label": "Botão",
+          "type": "text",
+          "optional": true,
+          "help": "Vazio: sem botão."
+        },
+        {
+          "key": "link",
+          "label": "Botão: link",
+          "type": "text",
+          "optional": true,
+          "help": "Ex.: /demonstracao, /consultoria#etapas ou um endereço completo (https://...). Vazio: abre o WhatsApp da empresa."
+        },
+        {
+          "key": "utmSource",
+          "label": "Origem dos links rastreáveis (UTM)",
+          "type": "text",
+          "optional": true,
+          "help": "Ex.: siteempresa. Preenchido, todo link para outro site leva utm_source, utm_medium=site e utm_content."
+        }
+      ]
+    },
+    {
+      "type": "hero",
+      "label": "Abertura",
+      "group": "Topo",
+      "description": "Título, texto, dois botões e a foto com um cartão do sistema por cima.",
+      "skeleton": [
+        "title text buttons | image"
+      ],
+      "fields": [
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "help": "Entre *asteriscos* sai na cor de destaque."
+        },
+        {
+          "key": "text",
+          "label": "Texto",
+          "type": "area",
+          "optional": true
+        },
+        {
+          "key": "button",
+          "label": "Botão",
+          "type": "text",
+          "optional": true,
+          "help": "Vazio: sem botão."
+        },
+        {
+          "key": "link",
+          "label": "Botão: link",
+          "type": "text",
+          "optional": true,
+          "help": "Ex.: /demonstracao, /consultoria#etapas ou um endereço completo (https://...). Vazio: abre o WhatsApp da empresa."
+        },
+        {
+          "key": "button2",
+          "label": "Segundo botão",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "link2",
+          "label": "Segundo botão: link",
+          "type": "text",
+          "optional": true,
+          "help": "Ex.: /demonstracao, /consultoria#etapas ou um endereço completo (https://...). Vazio: abre o WhatsApp da empresa."
+        },
+        {
+          "key": "image",
+          "label": "Foto",
+          "type": "image",
+          "optional": true
+        },
+        {
+          "key": "imageAlt",
+          "label": "Descrição da foto",
+          "type": "text",
+          "optional": true,
+          "help": "O que a foto mostra, para quem usa leitor de tela."
+        },
+        {
+          "key": "cardTitle",
+          "label": "Cartão: título",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "cardRows",
+          "label": "Cartão: linhas",
+          "type": "area",
+          "optional": true,
+          "help": "Uma linha por item, partes separadas por |. *Texto* vira etiqueta; **texto**, etiqueta forte. Tabela: a primeira linha é o cabeçalho. Lista: comece com [x] o que está feito. Barras: Nome | 0 a 100. Vazio: sem cartão."
+        }
+      ]
+    },
+    {
+      "type": "pagehead",
+      "label": "Topo de página",
+      "group": "Topo",
+      "description": "O título das páginas internas, com foto opcional.",
+      "skeleton": [
+        "title text | image"
+      ],
+      "fields": [
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "help": "Entre *asteriscos* sai na cor de destaque."
+        },
+        {
+          "key": "text",
+          "label": "Texto",
+          "type": "area",
+          "optional": true
+        },
+        {
+          "key": "image",
+          "label": "Foto",
+          "type": "image",
+          "optional": true
+        },
+        {
+          "key": "imageAlt",
+          "label": "Descrição da foto",
+          "type": "text",
+          "optional": true,
+          "help": "O que a foto mostra, para quem usa leitor de tela."
+        }
+      ]
+    },
+    {
+      "type": "banner",
+      "label": "Faixa escura com foto",
+      "group": "Topo",
+      "description": "Foto larga com texto por cima, no meio da página ou como topo dela.",
+      "skeleton": [
+        "@dark title text button | image"
+      ],
+      "fields": [
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "help": "Entre *asteriscos* sai na cor de destaque."
+        },
+        {
+          "key": "text",
+          "label": "Texto",
+          "type": "area",
+          "optional": true
+        },
+        {
+          "key": "button",
+          "label": "Botão",
+          "type": "text",
+          "optional": true,
+          "help": "Vazio: sem botão."
+        },
+        {
+          "key": "link",
+          "label": "Botão: link",
+          "type": "text",
+          "optional": true,
+          "help": "Ex.: /demonstracao, /consultoria#etapas ou um endereço completo (https://...). Vazio: abre o WhatsApp da empresa."
+        },
+        {
+          "key": "image",
+          "label": "Foto",
+          "type": "image",
+          "optional": true
+        },
+        {
+          "key": "imageAlt",
+          "label": "Descrição da foto",
+          "type": "text",
+          "optional": true,
+          "help": "O que a foto mostra, para quem usa leitor de tela."
+        },
+        {
+          "key": "top",
+          "label": "É o topo da página",
+          "type": "select",
+          "options": [
+            {
+              "value": "nao",
+              "label": "Não"
+            },
+            {
+              "value": "sim",
+              "label": "Sim"
+            }
+          ]
+        },
+        {
+          "key": "photo",
+          "label": "Foto",
+          "type": "select",
+          "options": [
+            {
+              "value": "larga",
+              "label": "Ocupa a faixa toda"
+            },
+            {
+              "value": "lateral",
+              "label": "Só do lado direito"
+            }
+          ]
+        },
+        {
+          "key": "flip",
+          "label": "Espelhar a foto",
+          "type": "select",
+          "options": [
+            {
+              "value": "nao",
+              "label": "Não"
+            },
+            {
+              "value": "sim",
+              "label": "Sim"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "flow",
+      "label": "Faixa do dinheiro",
+      "group": "Conteúdo",
+      "description": "Uma faixa que estreita a cada etapa, com uma perda em cada uma. Precisa de cinco etapas.",
+      "skeleton": [
+        "title",
+        "wide"
+      ],
+      "fields": [
+        {
+          "key": "anchor",
+          "label": "Âncora",
+          "type": "text",
+          "optional": true,
+          "help": "Um nome sem espaços (ex.: etapas) para links como /consultoria#etapas."
+        },
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "help": "Entre *asteriscos* sai na cor de destaque."
+        },
+        {
+          "key": "items",
+          "label": "Etapas",
+          "type": "items",
+          "min": 5,
+          "max": 5,
+          "itemTitle": "stage",
+          "fields": [
+            {
+              "key": "stage",
+              "label": "Etapa",
+              "type": "text"
+            },
+            {
+              "key": "loss",
+              "label": "O que se perde",
+              "type": "text"
+            }
+          ],
+          "newItem": {
+            "stage": "Etapa",
+            "loss": "O que se perde"
+          }
+        },
+        {
+          "key": "end",
+          "label": "Fim da faixa",
+          "type": "text"
+        },
+        {
+          "key": "endText",
+          "label": "Texto na ponta",
+          "type": "text",
+          "help": "Curto: até 12 letras."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "label": "Cartões com foto",
+      "group": "Conteúdo",
+      "description": "Recursos com foto e texto, ou fotos quadradas com uma frase.",
+      "skeleton": [
+        "title",
+        "cards:3",
+        "cards:3"
+      ],
+      "fields": [
+        {
+          "key": "anchor",
+          "label": "Âncora",
+          "type": "text",
+          "optional": true,
+          "help": "Um nome sem espaços (ex.: etapas) para links como /consultoria#etapas."
+        },
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "help": "Entre *asteriscos* sai na cor de destaque."
+        },
+        {
+          "key": "more",
+          "label": "Link ao lado do título",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "link",
+          "label": "Link: destino",
+          "type": "text",
+          "optional": true,
+          "help": "Ex.: /demonstracao, /consultoria#etapas ou um endereço completo (https://...). Vazio: abre o WhatsApp da empresa."
+        },
+        {
+          "key": "items",
+          "label": "Cartões",
+          "type": "items",
+          "min": 0,
+          "max": 12,
+          "itemTitle": "title",
+          "fields": [
+            {
+              "key": "image",
+              "label": "Foto",
+              "type": "image",
+              "optional": true
+            },
+            {
+              "key": "title",
+              "label": "Título",
+              "type": "text"
+            },
+            {
+              "key": "text",
+              "label": "Texto",
+              "type": "area",
+              "optional": true
+            }
+          ],
+          "newItem": {
+            "image": "",
+            "title": "Novo cartão",
+            "text": ""
+          }
+        },
+        {
+          "key": "shape",
+          "label": "Formato da foto",
+          "type": "select",
+          "options": [
+            {
+              "value": "deitada",
+              "label": "Deitada"
+            },
+            {
+              "value": "quadrada",
+              "label": "Quadrada"
+            }
+          ]
+        },
+        {
+          "key": "tone",
+          "label": "Fundo",
+          "type": "select",
+          "options": [
+            {
+              "value": "areia",
+              "label": "Areia"
+            },
+            {
+              "value": "branco",
+              "label": "Branco"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "label": "Foto e texto",
+      "group": "Conteúdo",
+      "description": "Foto de um lado, texto do outro. Sem foto, o título fica no lugar dela.",
+      "skeleton": [
+        "image | title text button"
+      ],
+      "fields": [
+        {
+          "key": "anchor",
+          "label": "Âncora",
+          "type": "text",
+          "optional": true,
+          "help": "Um nome sem espaços (ex.: etapas) para links como /consultoria#etapas."
+        },
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "help": "Entre *asteriscos* sai na cor de destaque."
+        },
+        {
+          "key": "text",
+          "label": "Texto",
+          "type": "area",
+          "optional": true
+        },
+        {
+          "key": "text2",
+          "label": "Segundo texto",
+          "type": "area",
+          "optional": true
+        },
+        {
+          "key": "button",
+          "label": "Botão",
+          "type": "text",
+          "optional": true,
+          "help": "Vazio: sem botão."
+        },
+        {
+          "key": "link",
+          "label": "Botão: link",
+          "type": "text",
+          "optional": true,
+          "help": "Ex.: /demonstracao, /consultoria#etapas ou um endereço completo (https://...). Vazio: abre o WhatsApp da empresa."
+        },
+        {
+          "key": "image",
+          "label": "Foto",
+          "type": "image",
+          "optional": true
+        },
+        {
+          "key": "imageAlt",
+          "label": "Descrição da foto",
+          "type": "text",
+          "optional": true,
+          "help": "O que a foto mostra, para quem usa leitor de tela."
+        },
+        {
+          "key": "side",
+          "label": "Lado da foto",
+          "type": "select",
+          "options": [
+            {
+              "value": "esquerda",
+              "label": "Esquerda"
+            },
+            {
+              "value": "direita",
+              "label": "Direita"
+            }
+          ]
+        },
+        {
+          "key": "tone",
+          "label": "Fundo",
+          "type": "select",
+          "options": [
+            {
+              "value": "branco",
+              "label": "Branco"
+            },
+            {
+              "value": "areia",
+              "label": "Areia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "tour",
+      "label": "O sistema por dentro",
+      "group": "Conteúdo",
+      "description": "Um botão por área e uma tela ilustrativa com os dados que você digitar.",
+      "skeleton": [
+        "chips:5",
+        "title text | wide"
+      ],
+      "fields": [
+        {
+          "key": "anchor",
+          "label": "Âncora",
+          "type": "text",
+          "optional": true,
+          "help": "Um nome sem espaços (ex.: etapas) para links como /consultoria#etapas."
+        },
+        {
+          "key": "items",
+          "label": "Áreas",
+          "type": "items",
+          "min": 1,
+          "max": 8,
+          "itemTitle": "label",
+          "fields": [
+            {
+              "key": "label",
+              "label": "Botão",
+              "type": "text"
+            },
+            {
+              "key": "title",
+              "label": "Título",
+              "type": "text"
+            },
+            {
+              "key": "text",
+              "label": "Texto",
+              "type": "area",
+              "optional": true
+            },
+            {
+              "key": "screen",
+              "label": "Tela",
+              "type": "select",
+              "options": [
+                {
+                  "value": "tabela",
+                  "label": "Tabela"
+                },
+                {
+                  "value": "etiquetas",
+                  "label": "Etiquetas"
+                },
+                {
+                  "value": "lista",
+                  "label": "Lista de tarefas"
+                },
+                {
+                  "value": "barras",
+                  "label": "Barras"
+                },
+                {
+                  "value": "avisos",
+                  "label": "Avisos"
+                }
+              ]
+            },
+            {
+              "key": "note",
+              "label": "Frase acima da tela",
+              "type": "text",
+              "optional": true
+            },
+            {
+              "key": "rows",
+              "label": "Dados da tela",
+              "type": "area",
+              "help": "Uma linha por item, partes separadas por |. *Texto* vira etiqueta; **texto**, etiqueta forte. Tabela: a primeira linha é o cabeçalho. Lista: comece com [x] o que está feito. Barras: Nome | 0 a 100."
+            }
+          ],
+          "newItem": {
+            "label": "Nova área",
+            "title": "O que ela faz",
+            "text": "",
+            "screen": "tabela",
+            "note": "",
+            "rows": "Item | Saldo\nExemplo | 10"
+          }
+        },
+        {
+          "key": "note",
+          "label": "Aviso no pé",
+          "type": "text",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "label": "Linha do tempo",
+      "group": "Conteúdo",
+      "description": "Os momentos do dia, com foto.",
+      "skeleton": [
+        "title",
+        "cards:5"
+      ],
+      "fields": [
+        {
+          "key": "anchor",
+          "label": "Âncora",
+          "type": "text",
+          "optional": true,
+          "help": "Um nome sem espaços (ex.: etapas) para links como /consultoria#etapas."
+        },
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "help": "Entre *asteriscos* sai na cor de destaque."
+        },
+        {
+          "key": "items",
+          "label": "Momentos",
+          "type": "items",
+          "min": 2,
+          "max": 5,
+          "itemTitle": "title",
+          "fields": [
+            {
+              "key": "image",
+              "label": "Foto",
+              "type": "image",
+              "optional": true
+            },
+            {
+              "key": "title",
+              "label": "Título",
+              "type": "text"
+            },
+            {
+              "key": "text",
+              "label": "Texto",
+              "type": "area",
+              "optional": true
+            }
+          ],
+          "newItem": {
+            "image": "",
+            "title": "Novo momento",
+            "text": ""
+          }
+        }
+      ]
+    },
+    {
+      "type": "facts",
+      "label": "Três destaques",
+      "group": "Conteúdo",
+      "description": "Palavras grandes com uma frase embaixo.",
+      "skeleton": [
+        "cards:3"
+      ],
+      "fields": [
+        {
+          "key": "anchor",
+          "label": "Âncora",
+          "type": "text",
+          "optional": true,
+          "help": "Um nome sem espaços (ex.: etapas) para links como /consultoria#etapas."
+        },
+        {
+          "key": "items",
+          "label": "Destaques",
+          "type": "items",
+          "min": 1,
+          "max": 3,
+          "itemTitle": "title",
+          "fields": [
+            {
+              "key": "title",
+              "label": "Título",
+              "type": "text"
+            },
+            {
+              "key": "text",
+              "label": "Texto",
+              "type": "area",
+              "optional": true
+            }
+          ],
+          "newItem": {
+            "title": "Destaque",
+            "text": ""
+          }
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "label": "Comparação",
+      "group": "Conteúdo",
+      "description": "Uma tabela; a última coluna sai em destaque.",
+      "skeleton": [
+        "title | text",
+        "items:4"
+      ],
+      "fields": [
+        {
+          "key": "anchor",
+          "label": "Âncora",
+          "type": "text",
+          "optional": true,
+          "help": "Um nome sem espaços (ex.: etapas) para links como /consultoria#etapas."
+        },
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "help": "Entre *asteriscos* sai na cor de destaque."
+        },
+        {
+          "key": "text",
+          "label": "Texto",
+          "type": "area",
+          "optional": true
+        },
+        {
+          "key": "rows",
+          "label": "Tabela",
+          "type": "area",
+          "help": "Uma linha por item, colunas separadas por |. A primeira linha é o cabeçalho."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "label": "Etapas",
+      "group": "Conteúdo",
+      "description": "Etapas numeradas, com o título ao lado.",
+      "skeleton": [
+        "title text | items:4"
+      ],
+      "fields": [
+        {
+          "key": "anchor",
+          "label": "Âncora",
+          "type": "text",
+          "optional": true,
+          "help": "Um nome sem espaços (ex.: etapas) para links como /consultoria#etapas."
+        },
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "help": "Entre *asteriscos* sai na cor de destaque."
+        },
+        {
+          "key": "text",
+          "label": "Texto",
+          "type": "area",
+          "optional": true
+        },
+        {
+          "key": "items",
+          "label": "Etapas",
+          "type": "items",
+          "min": 1,
+          "max": 8,
+          "itemTitle": "title",
+          "fields": [
+            {
+              "key": "title",
+              "label": "Título",
+              "type": "text"
+            },
+            {
+              "key": "text",
+              "label": "Texto",
+              "type": "area",
+              "optional": true
+            }
+          ],
+          "newItem": {
+            "title": "Nova etapa",
+            "text": ""
+          }
+        }
+      ]
+    },
+    {
+      "type": "person",
+      "label": "Pessoa da equipe",
+      "group": "Conteúdo",
+      "description": "Nome, função e apresentação em fundo escuro. O retrato é opcional.",
+      "skeleton": [
+        "@dark image | title text"
+      ],
+      "fields": [
+        {
+          "key": "anchor",
+          "label": "Âncora",
+          "type": "text",
+          "optional": true,
+          "help": "Um nome sem espaços (ex.: etapas) para links como /consultoria#etapas."
+        },
+        {
+          "key": "name",
+          "label": "Nome",
+          "type": "text"
+        },
+        {
+          "key": "role",
+          "label": "Função",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "text",
+          "label": "Texto",
+          "type": "area",
+          "optional": true
+        },
+        {
+          "key": "text2",
+          "label": "Segundo texto",
+          "type": "area",
+          "optional": true
+        },
+        {
+          "key": "image",
+          "label": "Retrato",
+          "type": "image",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "label": "Perguntas",
+      "group": "Conteúdo",
+      "description": "Perguntas que abrem e fecham.",
+      "skeleton": [
+        "title | items:4"
+      ],
+      "fields": [
+        {
+          "key": "anchor",
+          "label": "Âncora",
+          "type": "text",
+          "optional": true,
+          "help": "Um nome sem espaços (ex.: etapas) para links como /consultoria#etapas."
+        },
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "help": "Entre *asteriscos* sai na cor de destaque."
+        },
+        {
+          "key": "text",
+          "label": "Texto",
+          "type": "area",
+          "optional": true
+        },
+        {
+          "key": "items",
+          "label": "Perguntas",
+          "type": "items",
+          "min": 1,
+          "max": 12,
+          "itemTitle": "q",
+          "fields": [
+            {
+              "key": "q",
+              "label": "Pergunta",
+              "type": "text"
+            },
+            {
+              "key": "a",
+              "label": "Resposta",
+              "type": "area"
+            }
+          ],
+          "newItem": {
+            "q": "Nova pergunta?",
+            "a": ""
+          }
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "label": "Chamada",
+      "group": "Conteúdo",
+      "description": "Faixa colorida com um botão, com ou sem foto.",
+      "skeleton": [
+        "@dark title text button | image"
+      ],
+      "fields": [
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "help": "Entre *asteriscos* sai na cor de destaque."
+        },
+        {
+          "key": "text",
+          "label": "Texto",
+          "type": "area",
+          "optional": true
+        },
+        {
+          "key": "button",
+          "label": "Botão",
+          "type": "text",
+          "optional": true,
+          "help": "Vazio: sem botão."
+        },
+        {
+          "key": "link",
+          "label": "Botão: link",
+          "type": "text",
+          "optional": true,
+          "help": "Ex.: /demonstracao, /consultoria#etapas ou um endereço completo (https://...). Vazio: abre o WhatsApp da empresa."
+        },
+        {
+          "key": "image",
+          "label": "Foto",
+          "type": "image",
+          "optional": true
+        },
+        {
+          "key": "imageAlt",
+          "label": "Descrição da foto",
+          "type": "text",
+          "optional": true,
+          "help": "O que a foto mostra, para quem usa leitor de tela."
+        }
+      ]
+    },
+    {
+      "type": "posts",
+      "label": "Últimos artigos",
+      "group": "Artigos",
+      "description": "Os três artigos mais novos. Sem post no ar, a seção não aparece.",
+      "skeleton": [
+        "title",
+        "cards:3"
+      ],
+      "fields": [
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "help": "Entre *asteriscos* sai na cor de destaque."
+        },
+        {
+          "key": "more",
+          "label": "Link ao lado do título",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "topics",
+          "label": "Assuntos",
+          "type": "area",
+          "optional": true,
+          "help": "Um por linha, com a grafia que deve aparecer no cartão."
+        }
+      ]
+    },
+    {
+      "type": "articles",
+      "label": "Artigos (lista completa)",
+      "group": "Artigos",
+      "description": "Os posts de Gestor de mídias › Blog: o mais novo em destaque e os outros, com filtro.",
+      "skeleton": [
+        "image:wide | title text button",
+        "chips:5",
+        "cards:3"
+      ],
+      "fields": [
+        {
+          "key": "title",
+          "label": "Título da lista",
+          "type": "text"
+        },
+        {
+          "key": "topics",
+          "label": "Assuntos do filtro",
+          "type": "area",
+          "optional": true,
+          "help": "Um por linha. Para o artigo entrar no assunto, use o mesmo nome nas etiquetas do post."
+        }
+      ]
+    },
+    {
+      "type": "contact",
+      "label": "Contato ou demonstração",
+      "group": "Contato",
+      "description": "Texto, canais e o formulário. Cada envio vira um lead no painel.",
+      "skeleton": [
+        "title text items:3 | form"
+      ],
+      "fields": [
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "help": "Entre *asteriscos* sai na cor de destaque."
+        },
+        {
+          "key": "text",
+          "label": "Texto",
+          "type": "area",
+          "optional": true
+        },
+        {
+          "key": "channels",
+          "label": "Mostrar os canais",
+          "type": "select",
+          "help": "Vêm de Loja › Contatos do site.",
+          "options": [
+            {
+              "value": "sim",
+              "label": "Sim"
+            },
+            {
+              "value": "nao",
+              "label": "Não"
+            }
+          ]
+        },
+        {
+          "key": "hours",
+          "label": "Atendimento",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "nextTitle",
+          "label": "Próximos passos: título",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "next",
+          "label": "Próximos passos",
+          "type": "area",
+          "optional": true,
+          "help": "Um por linha."
+        },
+        {
+          "key": "image",
+          "label": "Foto",
+          "type": "image",
+          "optional": true
+        },
+        {
+          "key": "companyLabel",
+          "label": "Formulário: nome do negócio",
+          "type": "text",
+          "optional": true,
+          "help": "Vazio: o campo não aparece."
+        },
+        {
+          "key": "segmentsLabel",
+          "label": "Formulário: rótulo do tipo",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "segments",
+          "label": "Formulário: tipos",
+          "type": "area",
+          "optional": true,
+          "help": "Um por linha. Vazio: o campo não aparece."
+        },
+        {
+          "key": "city",
+          "label": "Formulário: pedir a cidade",
+          "type": "select",
+          "options": [
+            {
+              "value": "nao",
+              "label": "Não"
+            },
+            {
+              "value": "sim",
+              "label": "Sim"
+            }
+          ]
+        },
+        {
+          "key": "topicsLabel",
+          "label": "Formulário: rótulo do assunto",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "topics",
+          "label": "Formulário: assuntos",
+          "type": "area",
+          "optional": true,
+          "help": "Um por linha."
+        },
+        {
+          "key": "message",
+          "label": "Formulário: mensagem livre",
+          "type": "select",
+          "options": [
+            {
+              "value": "sim",
+              "label": "Sim"
+            },
+            {
+              "value": "nao",
+              "label": "Não"
+            }
+          ]
+        },
+        {
+          "key": "extra",
+          "label": "Formulário: opção para marcar",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "consent",
+          "label": "Formulário: aceite",
+          "type": "area"
+        },
+        {
+          "key": "button",
+          "label": "Formulário: botão",
+          "type": "text"
+        },
+        {
+          "key": "intro",
+          "label": "Começo da mensagem do WhatsApp",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "doneTitle",
+          "label": "Depois do envio: título",
+          "type": "text"
+        },
+        {
+          "key": "doneText",
+          "label": "Depois do envio: texto",
+          "type": "area",
+          "optional": true
+        },
+        {
+          "key": "source",
+          "label": "Origem no Analytics",
+          "type": "text",
+          "optional": true,
+          "help": "Ex.: contato, demonstracao."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "description": "Título e texto corrido.",
+      "skeleton": [
+        "title text:8"
+      ],
+      "fields": [
+        {
+          "key": "anchor",
+          "label": "Âncora",
+          "type": "text",
+          "optional": true,
+          "help": "Um nome sem espaços (ex.: etapas) para links como /consultoria#etapas."
+        },
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "help": "Entre *asteriscos* sai na cor de destaque."
+        },
+        {
+          "key": "text",
+          "label": "Texto",
+          "type": "area"
+        }
+      ]
+    },
+    {
+      "type": "document",
+      "label": "Documento (contrato)",
+      "group": "Conteúdo",
+      "description": "O texto em vigor de um contrato da empresa: privacidade, termos.",
+      "skeleton": [
+        "title text:8"
+      ],
+      "fields": [
+        {
+          "key": "anchor",
+          "label": "Âncora",
+          "type": "text",
+          "optional": true,
+          "help": "Um nome sem espaços (ex.: etapas) para links como /consultoria#etapas."
+        },
+        {
+          "key": "contract",
+          "label": "Contrato",
+          "type": "contract",
+          "help": "Os contratos com versão publicada. Escolher um publica o texto dele no site."
+        },
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "version",
+          "label": "Versão no pé",
+          "type": "select",
+          "options": [
+            {
+              "value": "sim",
+              "label": "Mostrar a versão e a data"
+            },
+            {
+              "value": "nao",
+              "label": "Esconder"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "footer",
+      "label": "Rodapé",
+      "group": "Global",
+      "global": true,
+      "description": "Marca, links, contatos e a linha legal.",
+      "skeleton": [
+        "@dark logo | links:4 | links:3"
+      ],
+      "fields": [
+        {
+          "key": "about",
+          "label": "Sobre a empresa",
+          "type": "area"
+        },
+        {
+          "key": "links",
+          "label": "Links",
+          "type": "area",
+          "help": "Um por linha: Texto | link."
+        },
+        {
+          "key": "legal",
+          "label": "Links legais",
+          "type": "area",
+          "optional": true,
+          "help": "Um por linha: Texto | link. As preferências de cookies entram sozinhas."
+        },
+        {
+          "key": "note",
+          "label": "Linha legal",
+          "type": "text",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "sectionDefaults": {
+    "header": {
+      "symbol": "",
+      "symbolLight": "",
+      "logo": "{empresa}",
+      "icon": "",
+      "shareImage": "",
+      "menu": [
+        {
+          "label": "Início",
+          "link": "/"
+        },
+        {
+          "label": "Conheça o app",
+          "link": "/conheca-o-app"
+        },
+        {
+          "label": "Consultoria",
+          "link": "/consultoria"
+        },
+        {
+          "label": "Artigos",
+          "link": "/artigos"
+        },
+        {
+          "label": "Contato",
+          "link": "/contato"
+        }
+      ],
+      "button": "Solicitar demonstração",
+      "link": "/demonstracao",
+      "utmSource": ""
+    },
+    "hero": {
+      "title": "O lucro da sua cozinha não pode ir para o lixo.",
+      "text": "Controle a rotina da cozinha em um único lugar: pré-preparo, lotes, estoque, compras, produção e perdas.",
+      "button": "Solicitar demonstração",
+      "link": "/demonstracao",
+      "button2": "Conheça o app",
+      "link2": "/conheca-o-app",
+      "image": "/_template/img/equipe.webp",
+      "imageAlt": "Equipe sorrindo enquanto cozinha junta",
+      "cardTitle": "Lotes de hoje",
+      "cardRows": "Preparo | Saldo | Validade\nMolho de tomate | 8,2 kg | **Usar hoje**\nFilé porcionado | 36 un | 2 dias\nCurry verde | 1,4 kg | 4 dias\nFundo de legumes | 12 L | 5 dias"
+    },
+    "pagehead": {
+      "title": "Título da página",
+      "text": "",
+      "image": "",
+      "imageAlt": ""
+    },
+    "banner": {
+      "title": "Quem não controla, perde dinheiro.",
+      "text": "E perde um pouco em cada etapa. Nenhuma perda sozinha assusta. Somadas, elas são o lugar para onde vai o lucro do seu negócio.",
+      "button": "Quero parar de perder",
+      "link": "/demonstracao",
+      "image": "/_template/img/cozinha.webp",
+      "imageAlt": "Cozinheiro trabalhando em cozinha profissional",
+      "top": "nao",
+      "photo": "larga",
+      "flip": "sim"
+    },
+    "flow": {
+      "anchor": "",
+      "title": "Para onde vai o dinheiro da sua cozinha",
+      "items": [
+        {
+          "stage": "Compra",
+          "loss": "Comprou além do necessário"
+        },
+        {
+          "stage": "Recebimento",
+          "loss": "Entrou sem conferência"
+        },
+        {
+          "stage": "Estoque",
+          "loss": "Lote venceu sem ninguém ver"
+        },
+        {
+          "stage": "Pré-preparo",
+          "loss": "Sobrou preparo no fim do turno"
+        },
+        {
+          "stage": "Produção",
+          "loss": "Porção saiu fora do padrão"
+        }
+      ],
+      "end": "Lucro",
+      "endText": "O que sobra"
+    },
+    "cards": {
+      "anchor": "",
+      "title": "Da entrada à saída, tudo em um único lugar.",
+      "more": "Ver o app por dentro",
+      "link": "/conheca-o-app",
+      "items": [
+        {
+          "image": "/_template/img/feira.webp",
+          "title": "Entrada e saída",
+          "text": "Cada alimento que chega, sai ou muda de lugar fica registrado, com quantidade e responsável."
+        },
+        {
+          "image": "/_template/img/prateleiras.webp",
+          "title": "Estoque e lotes",
+          "text": "Saldo por lote e validade à vista, para usar primeiro o que vence primeiro."
+        },
+        {
+          "image": "/_template/img/corte.webp",
+          "title": "Pré-preparo",
+          "text": "A equipe sabe o que preparar, quanto e para quando, sem depender de papel na parede."
+        },
+        {
+          "image": "/_template/img/prato.webp",
+          "title": "Fluxo de produção",
+          "text": "Do insumo ao prato, você acompanha em que etapa está cada produção."
+        },
+        {
+          "image": "/_template/img/ingredientes.webp",
+          "title": "Compras",
+          "text": "Compre pelo que a cozinha realmente consome, e não pelo medo de faltar."
+        },
+        {
+          "image": "/_template/img/tabua.webp",
+          "title": "Perdas e insights",
+          "text": "Veja o que foi descartado, por qual motivo e quanto custou. É aqui que a economia começa."
+        }
+      ],
+      "shape": "deitada",
+      "tone": "areia"
+    },
+    "split": {
+      "anchor": "",
+      "title": "O app mostra. A consultoria muda o hábito.",
+      "text": "Ter todos os recursos não basta se a cozinha continua trabalhando do mesmo jeito. Por isso, nossa equipe vai até você, presencialmente, para ajustar hábitos e processos aos padrões de qualidade.",
+      "text2": "",
+      "button": "Como funciona a consultoria",
+      "link": "/consultoria",
+      "image": "/_template/img/chef.webp",
+      "imageAlt": "Chef de avental em cozinha profissional",
+      "side": "esquerda",
+      "tone": "branco"
+    },
+    "tour": {
+      "anchor": "",
+      "items": [
+        {
+          "label": "Entrada e saída",
+          "title": "Tudo que entra, sai ou muda de lugar",
+          "text": "Quem recebeu, quanto entrou, para onde foi. O registro acontece na hora e o saldo acompanha.",
+          "screen": "tabela",
+          "note": "",
+          "rows": "Alimento | Movimento | Quantidade | Quem\nTomate italiano | *Entrada* | 20 kg | Ana\nCamarão limpo | *Produção* | 3 kg | Rui\nLeite de coco | *Produção* | 4 L | Rui\nCoentro | *Perda* | 0,3 kg | Ana"
+        },
+        {
+          "label": "Lotes",
+          "title": "Cada preparo com nome, data e validade",
+          "text": "A etiqueta sai do app. O que vence primeiro aparece primeiro, e ninguém precisa abrir pote para descobrir.",
+          "screen": "etiquetas",
+          "note": "",
+          "rows": "Molho de tomate | Lote 0412 | Preparo 12/03 | Validade 15/03, usar hoje\nFilé porcionado | Lote 0415 | Preparo 14/03 | Validade 17/03\nCurry verde | Lote 0416 | Preparo 14/03 | Validade 19/03\nFundo de legumes | Lote 0418 | Preparo 15/03 | Validade 20/03"
+        },
+        {
+          "label": "Pré-preparo",
+          "title": "A lista do dia, na mão de quem faz",
+          "text": "Quantidade certa para o movimento esperado. A equipe marca o que terminou e o estoque é atualizado.",
+          "screen": "lista",
+          "note": "",
+          "rows": "[x] Porcionar filé, 180 g | 40 un\n[x] Bater pasta de curry verde | 1,5 kg\n[ ] Branquear legumes | 6 kg\n[ ] Reduzir molho de tomate | 10 kg"
+        },
+        {
+          "label": "Compras",
+          "title": "Comprar pelo consumo, não pelo receio",
+          "text": "O app cruza saldo e consumo e mostra o que precisa ser comprado. O que já está na prateleira fica fora da lista.",
+          "screen": "tabela",
+          "note": "",
+          "rows": "Item | Saldo | Mínimo | Sugestão\nArroz jasmim | 4 kg | 10 kg | **Comprar 10 kg**\nTomate italiano | 6 kg | 15 kg | **Comprar 15 kg**\nLeite de coco | 18 L | 8 L | *Não comprar*\nAzeite | 9 L | 5 L | *Não comprar*"
+        },
+        {
+          "label": "Perdas",
+          "title": "O desperdício com motivo e valor",
+          "text": "Cada descarte é registrado com o porquê. No fim da semana, você sabe onde agir primeiro.",
+          "screen": "barras",
+          "note": "Custo das perdas por motivo, esta semana",
+          "rows": "Validade vencida | 86\nSobra de pré-preparo | 58\nErro de porção | 37\nRecebimento fora do padrão | 21"
+        },
+        {
+          "label": "Insights",
+          "title": "O que os registros estão dizendo",
+          "text": "A rotina registrada vira orientação prática para produzir, comprar e vender melhor.",
+          "screen": "avisos",
+          "note": "",
+          "rows": "O molho de tomate sobra toda segunda | Reduza o lote de domingo e acompanhe por duas semanas.\nO coentro é o item que mais se perde | Compre em menor quantidade, com mais frequência.\nTrês lotes vencem amanhã | Coloque como prioridade no pré-preparo de hoje."
+        }
+      ],
+      "note": "Telas e dados ilustrativos."
+    },
+    "timeline": {
+      "anchor": "",
+      "title": "Um turno com o app",
+      "items": [
+        {
+          "image": "/_template/img/tabua.webp",
+          "title": "Abertura",
+          "text": "A equipe abre o app e vê o que vence hoje e o que precisa ser preparado."
+        },
+        {
+          "image": "/_template/img/feira.webp",
+          "title": "Recebimento",
+          "text": "A entrega é conferida, pesada e entra no estoque já com lote e validade."
+        },
+        {
+          "image": "/_template/img/preparo.webp",
+          "title": "Pré-preparo",
+          "text": "Cada preparo concluído baixa os insumos usados e gera a etiqueta."
+        },
+        {
+          "image": "/_template/img/prato.webp",
+          "title": "Serviço",
+          "text": "A produção consome os lotes na ordem certa."
+        },
+        {
+          "image": "/_template/img/salao.webp",
+          "title": "Fechamento",
+          "text": "Sobras e perdas são registradas. O gestor vê o resultado do dia."
+        }
+      ]
+    },
+    "facts": {
+      "anchor": "",
+      "items": [
+        {
+          "title": "Personalizada",
+          "text": "Desenhada para o seu cardápio, sua equipe e seu espaço."
+        },
+        {
+          "title": "Presencial",
+          "text": "Entregue pessoalmente, no dia a dia da operação."
+        },
+        {
+          "title": "Sob medida",
+          "text": "Duração definida a partir do tamanho da sua cozinha."
+        }
+      ]
+    },
+    "compare": {
+      "anchor": "",
+      "title": "Por que a consultoria faz diferença",
+      "text": "O app tem todos os recursos. Mas a economia aparece quando os hábitos e a forma de trabalhar também evoluem.",
+      "rows": "Na sua cozinha | Com o app | Com o app e a consultoria\nControle | Você registra estoque, lotes e perdas. | Você registra o que importa, com cadastro pronto e revisado.\nEquipe | Cada pessoa aprende no próprio ritmo. | Todos são treinados juntos, na prática.\nRotina | O app se adapta ao jeito atual de trabalhar. | O jeito de trabalhar é otimizado antes e durante o uso.\nPadrão | Você define os critérios de qualidade. | Critérios trazidos de grandes restaurantes e hotéis.\nPerdas | Você vê onde estão. | Você vê onde estão e sabe o que mudar."
+    },
+    "steps": {
+      "anchor": "etapas",
+      "title": "Como funciona",
+      "text": "O trabalho presencial, em cinco etapas.",
+      "items": [
+        {
+          "title": "Diagnóstico",
+          "text": "Conhecemos a cozinha em funcionamento: cardápio, estoque, turnos, equipe e onde as perdas acontecem."
+        },
+        {
+          "title": "Plano sob medida",
+          "text": "Definimos prioridades, padrões e o que muda na rotina. Nada de roteiro pronto."
+        },
+        {
+          "title": "Implantação do app",
+          "text": "Cadastramos insumos, fichas, lotes e áreas de estoque junto com você."
+        },
+        {
+          "title": "Treinamento na prática",
+          "text": "A equipe aprende trabalhando, na própria cozinha, durante o turno."
+        },
+        {
+          "title": "Padrão que permanece",
+          "text": "Revisamos os primeiros registros e entregamos a rotina pronta para seguir sem nós."
+        }
+      ]
+    },
+    "person": {
+      "anchor": "",
+      "name": "Nome da pessoa",
+      "role": "Especialista em implantação",
+      "text": "Quem entra na sua cozinha, entende a operação e conduz a mudança ao lado da equipe.",
+      "text2": "",
+      "image": ""
+    },
+    "faq": {
+      "anchor": "",
+      "title": "Perguntas frequentes",
+      "text": "",
+      "items": [
+        {
+          "q": "Preciso trocar o jeito de trabalhar de uma vez?",
+          "a": "Não. A mudança é feita por etapas, junto com a sua equipe."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Descubra para onde está indo o seu lucro.",
+      "text": "Mostramos o app funcionando com a realidade da sua cozinha.",
+      "button": "Solicitar demonstração",
+      "link": "/demonstracao",
+      "image": "",
+      "imageAlt": ""
+    },
+    "posts": {
+      "title": "Para ler entre um turno e outro",
+      "more": "Ver todos os artigos",
+      "topics": "Desperdício\nEstoque\nPré-preparo\nCompras\nEquipe"
+    },
+    "articles": {
+      "title": "Mais artigos",
+      "topics": "Desperdício\nEstoque\nPré-preparo\nCompras\nEquipe"
+    },
+    "contact": {
+      "title": "Fale com a gente.",
+      "text": "Dúvidas sobre o app, a consultoria ou os dois juntos: escreva e a nossa equipe responde.",
+      "channels": "sim",
+      "hours": "",
+      "nextTitle": "",
+      "next": "",
+      "image": "/_template/img/salao.webp",
+      "companyLabel": "",
+      "segmentsLabel": "",
+      "segments": "",
+      "city": "nao",
+      "topicsLabel": "Assunto",
+      "topics": "Consultoria de implantação\nConhecer o app\nSuporte\nOutro assunto",
+      "message": "sim",
+      "extra": "",
+      "consent": "Concordo com o uso dos meus dados para o contato.",
+      "button": "Enviar mensagem",
+      "intro": "Olá! Vim pelo site.",
+      "doneTitle": "Mensagem enviada.",
+      "doneText": "Obrigado pelo contato. Nossa equipe vai responder em breve.",
+      "source": "contato"
+    },
+    "text": {
+      "anchor": "",
+      "title": "Título",
+      "text": "Escreva aqui."
+    },
+    "document": {
+      "anchor": "",
+      "contract": "",
+      "title": "Política de privacidade",
+      "version": "sim"
+    },
+    "footer": {
+      "about": "Gestão da rotina da cozinha, com app e consultoria de implantação.",
+      "links": "Conheça o app | /conheca-o-app\nConsultoria | /consultoria\nArtigos | /artigos\nContato | /contato\nSolicitar demonstração | /demonstracao",
+      "legal": "",
+      "note": ""
+    }
+  },
+  "defaults": {
+    "theme": {
+      "palette": "oliva",
+      "fonts": "hanken"
+    },
+    "pages": [
+      {
+        "title": "Início",
+        "slug": "/",
+        "menu": false,
+        "seoTitle": "",
+        "seoDescription": "",
+        "sections": [
+          "hero",
+          "banner",
+          "flow",
+          "cards",
+          "split",
+          "posts",
+          {
+            "type": "cta",
+            "props": {
+              "image": "/_template/img/mesa.webp",
+              "imageAlt": "Clientes comendo em um restaurante"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Conheça o app",
+        "slug": "/conheca-o-app",
+        "menu": false,
+        "seoTitle": "",
+        "seoDescription": "",
+        "sections": [
+          {
+            "type": "pagehead",
+            "props": {
+              "title": "A rotina da cozinha inteira, à vista.",
+              "text": "Escolha uma área e veja como o app organiza o dia, do recebimento do alimento até o insight que evita a próxima perda.",
+              "image": "/_template/img/corte.webp",
+              "imageAlt": "Mãos picando legumes em uma tábua"
+            }
+          },
+          "tour",
+          "timeline",
+          {
+            "type": "split",
+            "props": {
+              "title": "Um bom app precisa de uma cozinha que saiba usá-lo.",
+              "text": "A consultoria de implantação adapta o app ao seu cardápio, treina a equipe e ajusta a forma de trabalhar aos padrões de qualidade.",
+              "button": "Conheça a consultoria",
+              "image": "",
+              "tone": "areia"
+            }
+          },
+          {
+            "type": "cta",
+            "props": {
+              "title": "Veja o app com a rotina da sua cozinha.",
+              "text": "Agende uma demonstração e traga suas dúvidas."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Consultoria",
+        "slug": "/consultoria",
+        "menu": false,
+        "seoTitle": "",
+        "seoDescription": "",
+        "sections": [
+          {
+            "type": "banner",
+            "props": {
+              "title": "A implantação acontece dentro da sua cozinha.",
+              "text": "Uma consultoria presencial e personalizada para o app virar hábito, e não só mais um app no celular.",
+              "button": "Falar sobre a consultoria",
+              "link": "/contato",
+              "image": "/_template/img/cozinheira.webp",
+              "imageAlt": "Cozinheira concentrada em um preparo",
+              "top": "sim",
+              "photo": "lateral"
+            }
+          },
+          "facts",
+          "compare",
+          "steps",
+          {
+            "type": "cards",
+            "props": {
+              "title": "De onde vem a nossa equipe",
+              "more": "",
+              "tone": "branco",
+              "shape": "quadrada",
+              "items": [
+                {
+                  "image": "/_template/img/jantar.webp",
+                  "title": "Restaurantes",
+                  "text": ""
+                },
+                {
+                  "image": "/_template/img/hotel.webp",
+                  "title": "Hotéis",
+                  "text": ""
+                },
+                {
+                  "image": "/_template/img/tailandesa.webp",
+                  "title": "Cozinhas do mundo",
+                  "text": ""
+                },
+                {
+                  "image": "/_template/img/prato.webp",
+                  "title": "Padrões de qualidade aplicados à rotina da cozinha",
+                  "text": ""
+                }
+              ]
+            }
+          },
+          {
+            "type": "cta",
+            "props": {
+              "title": "Vamos conhecer a sua cozinha?",
+              "text": "Conte como ela funciona hoje e montamos a consultoria para ela.",
+              "button": "Falar com a equipe",
+              "link": "/contato"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Artigos",
+        "slug": "/artigos",
+        "menu": false,
+        "seoTitle": "",
+        "seoDescription": "",
+        "sections": [
+          {
+            "type": "pagehead",
+            "props": {
+              "title": "Artigos",
+              "text": "Ideias práticas para controlar melhor a cozinha, reduzir o desperdício e cuidar do lucro."
+            }
+          },
+          "articles",
+          {
+            "type": "cta",
+            "props": {
+              "title": "Quer aplicar isso na sua cozinha?",
+              "text": "O app reúne o controle em um só lugar e a nossa consultoria ajuda a mudar a rotina."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Contato",
+        "slug": "/contato",
+        "menu": false,
+        "seoTitle": "",
+        "seoDescription": "",
+        "sections": [
+          "contact",
+          {
+            "type": "cta",
+            "props": {
+              "title": "Prefere ver o app funcionando?",
+              "text": "Peça uma demonstração e conheça o app na prática."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Solicitar demonstração",
+        "slug": "/demonstracao",
+        "menu": false,
+        "seoTitle": "",
+        "seoDescription": "",
+        "sections": [
+          {
+            "type": "contact",
+            "props": {
+              "title": "Veja onde a sua cozinha perde dinheiro.",
+              "text": "Solicite uma demonstração. Quanto mais soubermos da sua rotina, mais útil será a conversa.",
+              "channels": "nao",
+              "nextTitle": "O que acontece depois",
+              "next": "Entramos em contato para entender a sua operação.\nMarcamos o melhor dia e horário para você.\nMostramos o app com exemplos da sua cozinha e tiramos dúvidas.",
+              "image": "/_template/img/pratos.webp",
+              "companyLabel": "Nome do negócio",
+              "segmentsLabel": "Tipo de operação",
+              "segments": "Restaurante\nHotel\nBar ou café\nCozinha central\nBuffet ou eventos\nOutro",
+              "city": "sim",
+              "topicsLabel": "O que mais preocupa hoje?",
+              "topics": "Desperdício e perdas\nControle de estoque e lotes\nOrganização do pré-preparo\nCompras\nPadrão da equipe",
+              "message": "nao",
+              "extra": "Também quero saber sobre a consultoria de implantação",
+              "button": "Solicitar demonstração",
+              "intro": "Olá! Quero uma demonstração do app.",
+              "doneTitle": "Pedido recebido.",
+              "doneText": "Vamos entrar em contato para combinar a sua demonstração.",
+              "source": "demonstracao"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "variableKeys": [
+    "empresa",
+    "whatsapp",
+    "telefone",
+    "email",
+    "endereco",
+    "instagram"
+  ],
+  "variables": "Os textos aceitam {empresa}, {whatsapp}, {telefone}, {email}, {endereco} e {instagram} (de Loja › Contatos do site). Nos títulos, o que estiver entre *asteriscos* sai na cor de destaque. Os formulários de contato e de demonstração viram leads no painel. Os artigos são os posts de Gestor de mídias › Blog."
+}

@@ -1,0 +1,24 @@
+{
+  "name": "template-plataforma-0002",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Template plataforma 0002 Colheita: site de um sistema com consultoria (o app por dentro, etapas, comparação, demonstração, contato e artigos), editável no painel, com o @ocahub/kit",
+  "scripts": {
+    "dev": "nuxt dev --port 3034",
+    "build": "nuxt build",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "kit:sync": "npm --prefix ../rhfactor-kit run build && npm install --no-save --install-links ../rhfactor-kit --no-audit --no-fund",
+    "typecheck": "nuxt typecheck"
+  },
+  "dependencies": {
+    "@ocahub/kit": "^0.28.1",
+    "nuxt": "^4.5.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "typescript": "^5.9.0",
+    "vue-tsc": "^3.1.0"
+  }
+}
